@@ -10,10 +10,11 @@ Create a .env file with the following:
 SESSION_TOKEN=<aoc-session-token>
 ```
 
-Link the package locally:
+Install dependencies and link the CLI globally:
 
 ```sh
-npm link
+pnpm install
+pnpm link --global
 ```
 
 ## CLI
@@ -33,9 +34,9 @@ aoc --solve --day 1 --part 1
 Download puzzle inputs for every day folder that doesn't have one yet (inputs are not committed):
 
 ```sh
-npm run inputs                      # all years
-npm run inputs -- --year 2023       # one year
-npm run inputs -- -y 2023 -d 5      # one day
+pnpm inputs                         # all years
+pnpm inputs --year 2023             # one year
+pnpm inputs -y 2023 -d 5            # one day
 ```
 
 Submit a solution:
@@ -49,7 +50,7 @@ aoc --submit --day 1 --part 1
 Run tests with:
 
 ```sh
-npm test
+pnpm test
 ```
 
 ## Benchmark
@@ -57,7 +58,7 @@ npm test
 Run benchmarks with:
 
 ```sh
-npm run benchmark
+pnpm benchmark
 ```
 
 ## Puzzles

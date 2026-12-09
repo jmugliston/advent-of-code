@@ -1,4 +1,3 @@
-import fetch from "node-fetch";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
@@ -13,7 +12,7 @@ const { version } = JSON.parse(
   fs.readFileSync(path.join(__dirname, "../package.json"))
 );
 
-dotenv.config();
+dotenv.config({ quiet: true });
 
 const turndownService = new TurndownService({
   codeBlockStyle: "fenced",
