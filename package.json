@@ -14,7 +14,7 @@
     "test:coverage": "node --test --experimental-test-coverage ./src/challenges/**/*.test.js",
     "benchmark": "node ./src/benchmark.js"
   },
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "@graph-algorithm/minimum-cut": "^2.0.0",
     "algebra.js": "^0.2.6",
