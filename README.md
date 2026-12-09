@@ -30,6 +30,14 @@ Run a solution:
 aoc --solve --day 1 --part 1
 ```
 
+Download puzzle inputs for every day folder that doesn't have one yet (inputs are not committed):
+
+```sh
+npm run inputs                      # all years
+npm run inputs -- --year 2023       # one year
+npm run inputs -- -y 2023 -d 5      # one day
+```
+
 Submit a solution:
 
 ```

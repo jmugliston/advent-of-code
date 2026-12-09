@@ -56,8 +56,10 @@ const getPuzzleInput = async (year, day) => {
 
     const data = await res.text();
 
-    if (fs.existsSync(inputFile)) {
-      fs.unlinkSync(inputFile);
+    if (!res.ok) {
+      throw new Error(
+        `${res.status} ${res.statusText}: ${data.trim().split("\n")[0]}`
+      );
     }
 
     fs.writeFileSync(inputFile, data);

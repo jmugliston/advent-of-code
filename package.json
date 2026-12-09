@@ -12,7 +12,8 @@
     "test": "node --test ./src/challenges/**/*.test.js",
     "test:watch": "node --test --watch ./src/challenges/**/*.test.js",
     "test:coverage": "node --test --experimental-test-coverage ./src/challenges/**/*.test.js",
-    "benchmark": "node ./src/benchmark.js"
+    "benchmark": "node ./src/benchmark.js",
+    "inputs": "node ./src/download-inputs.js"
   },
   "license": "MIT",
   "dependencies": {
