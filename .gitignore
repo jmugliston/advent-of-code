@@ -2,3 +2,5 @@ node_modules
 .nyc_output
 .env
 coverage
+# Puzzle inputs (not to be shared)
+src/challenges/**/input.*
